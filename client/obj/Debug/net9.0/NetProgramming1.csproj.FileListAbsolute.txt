@@ -1,0 +1,14 @@
+C:\Users\Denis\Documents\projects C#\NetProgramming1\client\bin\Debug\net9.0\NetProgramming1.exe
+C:\Users\Denis\Documents\projects C#\NetProgramming1\client\bin\Debug\net9.0\NetProgramming1.deps.json
+C:\Users\Denis\Documents\projects C#\NetProgramming1\client\bin\Debug\net9.0\NetProgramming1.runtimeconfig.json
+C:\Users\Denis\Documents\projects C#\NetProgramming1\client\bin\Debug\net9.0\NetProgramming1.dll
+C:\Users\Denis\Documents\projects C#\NetProgramming1\client\bin\Debug\net9.0\NetProgramming1.pdb
+C:\Users\Denis\Documents\projects C#\NetProgramming1\client\obj\Debug\net9.0\NetProgramming1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Denis\Documents\projects C#\NetProgramming1\client\obj\Debug\net9.0\NetProgramming1.AssemblyInfoInputs.cache
+C:\Users\Denis\Documents\projects C#\NetProgramming1\client\obj\Debug\net9.0\NetProgramming1.AssemblyInfo.cs
+C:\Users\Denis\Documents\projects C#\NetProgramming1\client\obj\Debug\net9.0\NetProgramming1.csproj.CoreCompileInputs.cache
+C:\Users\Denis\Documents\projects C#\NetProgramming1\client\obj\Debug\net9.0\NetProgramming1.dll
+C:\Users\Denis\Documents\projects C#\NetProgramming1\client\obj\Debug\net9.0\refint\NetProgramming1.dll
+C:\Users\Denis\Documents\projects C#\NetProgramming1\client\obj\Debug\net9.0\NetProgramming1.pdb
+C:\Users\Denis\Documents\projects C#\NetProgramming1\client\obj\Debug\net9.0\NetProgramming1.genruntimeconfig.cache
+C:\Users\Denis\Documents\projects C#\NetProgramming1\client\obj\Debug\net9.0\ref\NetProgramming1.dll
